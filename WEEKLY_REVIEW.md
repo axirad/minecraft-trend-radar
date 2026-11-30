@@ -2,6 +2,34 @@
 
 ---
 
+## Week of Nov 30, 2026
+
+**🔥 PRIORITY:** JJ & Mikey → Alan Becker (AvM) → Aphmau → SSundee
+**🟢 WORTH HAVING:** Chip & Milo → CaseOh → OMZ → ItsFunneh
+**🟡 KEEP, BUT DON'T CHASE:** PrestonPlayz → Mikecrack
+**🔴 DEPRIORITIZE:** Yarik Paw → Nico & Cash → Verity → MrBeast Gaming
+
+- **JJ & Mikey** — BIG open holiday window. No licensed toys anywhere on the retail shelf until Spring 2027 — your custom figures have zero official competition through Christmas.
+- **Alan Becker (AvM)** — Ep 41 window open now. The E14 reaction wave is 23 days in and settling, and AVM Shorts Episode 41 is in its expected release window right now (December–January). When it drops, 34M subscribers still have nowhere to buy an official figure.
+- **Aphmau** — Season 7 in five days — act now. MyStreet: Faded Memories premieres December 5, right in the peak holiday gift window. The Christmas Limited Edition Mystery Plush is live at Target and Walmart, but custom figures fill what Bonkers doesn't cover. Last call to have stock ready before the demand spike.
+- **SSundee** — ATM10 Sky month four, still no toy. Consistent uploads with Crainer, four months running. Zero official toy line anywhere — your figures are uncontested through the holidays.
+- **Chip & Milo** — Wide open window. No mass-retail toy deal confirmed. Spawnpoint's DTC sells out quickly but leaves the holiday shelf bare.
+- **CaseOh** — Active holiday content, no shelf competition. Ongoing brand collabs, no official toy line.
+- **OMZ** — Amazon bundles cycling sold-outs, roleplay format at peak. Good fundamentals, but fans shop their own storefront first.
+- **ItsFunneh** — Rising steadily, toy shelf open. Interest has climbed every week since entering the tracker. 12M+ subscribers targeting the 5–10 demo, no mass-retail toy program anywhere.
+- **PrestonPlayz** — Bonkers Toys at Target and Amazon — direct shelf competition. Benchmark, don't lead.
+- **Mikecrack** — Stable. Enormous with younger Spanish-speaking kids, no mass-retail toy in that market.
+- **Yarik Paw** — Cooling further. Growth softening with no franchise deal in sight. Watchlist only.
+- **Nico & Cash** — At floor. Skip.
+- **Verity** — Done. The Youtooz collector window closed November 20. Nothing until next Halloween.
+- **MrBeast Gaming** — At floor. Not worth the effort.
+
+**Make this next:** Have Aphmau custom figures ready before December 5 — Season 7 premieres right in the gift window, demand will spike on premiere day, and the custom slot opens up wherever the Bonkers line doesn't reach. Keep JJ & Mikey holiday stock flowing alongside it; they're your confirmed top-sellers with no licensed competition until Spring.
+
+**Background (not merch):** Mojang's Winter Update (Ice Caves) is estimated for December 13–20, 2026 — good for holiday gaming-gift conversations. The Minecraft Movie sequel (July 2027) is in production in New Zealand. Both are Mojang IP Red Lava Toys cannot make merch of.
+
+---
+
 ## Week of Nov 23, 2026
 
 **🔥 PRIORITY:** JJ & Mikey → Alan Becker (AvM) → Aphmau → SSundee
