@@ -2,6 +2,34 @@
 
 ---
 
+## Week of Dec 7, 2026
+
+**🔥 PRIORITY:** JJ & Mikey → Alan Becker (AvM) → Aphmau → SSundee
+**🟢 WORTH HAVING:** Chip & Milo → CaseOh → OMZ → ItsFunneh
+**🟡 KEEP, BUT DON'T CHASE:** PrestonPlayz → Mikecrack
+**🔴 DEPRIORITIZE:** Yarik Paw → Nico & Cash → Verity → MrBeast Gaming
+
+- **JJ & Mikey** — BIG open holiday window. No licensed JJ & Mikey toys exist anywhere on the retail shelf — Bonkers and Scholastic don't arrive until Spring 2027. With Christmas less than three weeks away and your figures confirmed top sellers at shows, this is the week to push them hardest.
+- **Alan Becker (AvM)** — Ep 41 still imminent, still no toy. Episode 41 is in its release window and hasn't dropped yet — when it does, 34M subscribers will immediately search for merchandise and find nothing official. Keep Alan Becker stickers and prints at the show table now.
+- **Aphmau** — Season 7 is live — demand spike is here. MyStreet Season 7 'Faded Memories' Episode 1 premiered December 5, right in the peak holiday gift window. The Christmas Limited Edition Mystery Plush is live at Target and Walmart, but custom figures fill what Bonkers doesn't cover. The demand spike is happening right now.
+- **SSundee** — ATM10 Sky month five, still no toy. The All the Mods 10: To the Sky series with Crainer continues into its fifth month of consistent uploads with no sign of stopping. Still zero official toy line — your custom figures and stickers are uncontested through Christmas.
+- **Chip & Milo** — Wide open window, no competition. No mass-retail toy deal confirmed for EYstreem's Milo and Chip. Spawnpoint's DTC sells out quickly but leaves the holiday shelf bare.
+- **CaseOh** — Active uploads, no toy anywhere. High content pace through the holidays, no official toy line. The custom slot is wide open.
+- **OMZ** — Amazon bundles cycling sold-outs, roleplay format at peak. Good fundamentals, but their own Amazon storefront is where fans shop first.
+- **ItsFunneh** — Moving up, shelf still wide open. KREW gained momentum again this week — now at 12.2M subscribers with ~74M monthly views and consistent kid-safe content in the 5–10 demo. No mass-retail plush or figure program anywhere.
+- **PrestonPlayz** — Bonkers Toys at Target and Amazon — direct shelf competition. Benchmark, don't lead.
+- **Mikecrack** — Stable. Enormous with younger Spanish-speaking kids, no mass-retail toy in that market.
+- **Yarik Paw** — Cooling further. Growth softening with no franchise deal in sight. Watchlist only.
+- **Nico & Cash** — At floor. Skip.
+- **Verity** — Done until next Halloween.
+- **MrBeast Gaming** — At floor. Not worth the effort.
+
+**Make this next:** Push JJ & Mikey holiday figures hard — Christmas is under three weeks away, Bonkers doesn't arrive until Spring, and your figures have zero licensed competition. Have Aphmau custom figures at the show table too; Season 7 just launched and the demand spike is live right now.
+
+**Background (not merch):** Minecraft's Deep Freeze update (Ice Caves, Frostbite zombie) releases December 8 — good for holiday gaming-gift conversations this week. The Minecraft Movie sequel (July 2027) is in production in New Zealand. Both are Mojang IP Red Lava Toys cannot make merch of.
+
+---
+
 ## Week of Nov 30, 2026
 
 **🔥 PRIORITY:** JJ & Mikey → Alan Becker (AvM) → Aphmau → SSundee
