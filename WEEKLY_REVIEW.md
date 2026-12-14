@@ -2,6 +2,34 @@
 
 ---
 
+## Week of Dec 14, 2026
+
+**🔥 PRIORITY:** Alan Becker (AvM) → JJ & Mikey → Aphmau → SSundee
+**🟢 WORTH HAVING:** Chip & Milo → CaseOh → OMZ → ItsFunneh
+**🟡 KEEP, BUT DON'T CHASE:** PrestonPlayz → Mikecrack
+**🔴 DEPRIORITIZE:** Yarik Paw → Nico & Cash → Verity → MrBeast Gaming
+
+- **Alan Becker (AvM)** — Fresh trending video, still no toy anywhere. "Animation vs. Sonic" released December 12 and hit roughly 2.4 million views in its first 24 hours, trending #18 on US YouTube — a fresh wave of kids searching for AvM merch and finding nothing official. AVM Shorts Episode 41 is still unreleased, keeping the demand window wide open past Christmas and into January.
+- **JJ & Mikey** — Last call for the holiday window. No licensed JJ & Mikey toys exist on any retail shelf — Bonkers and Scholastic don't arrive until Spring 2027. Christmas is 11 days away with zero official competition. Push hard this week.
+- **Aphmau** — Season 7 nine days old, holiday buying still live. MyStreet Season 7 premiered December 5 and is now 9 days into peak holiday gift buying. Some retail SKUs are out of stock, others are at clearance — mixed signals at mass retail, but custom figures fill the gaps and new-season demand is real.
+- **SSundee** — Two active series, still no toy. ATM10 Sky with Crainer is in its fifth month, and the Lucky Block series has been active since September after a nine-year absence. Two live content pillars through Christmas with zero official toy line.
+- **Chip & Milo** — Wide open window, cheap knockoffs spreading. No mass-retail toy deal confirmed. Unlicensed brands on Walmart at clearance prices — cheap competition growing but official DTC still sells out when it restocks.
+- **CaseOh** — Active uploads, no toy anywhere. High content pace through the holidays. No official toy line on the Christmas shelf — the custom slot is wide open.
+- **OMZ** — Amazon bundles cycling sold-outs, roleplay format at peak. Good fundamentals, but their own Amazon storefront is where fans shop first.
+- **ItsFunneh** — Growing into Christmas, shelf still open. KREW at 12.2M subscribers with ~74M monthly views and gaining 100K per month. The figure shelf at Target/Walmart/Amazon is completely open.
+- **PrestonPlayz** — Bonkers Toys at Target and Amazon — direct shelf competition. Benchmark, don't lead.
+- **Mikecrack** — Stable, enormous with younger Spanish-speaking kids. No mass-retail toy in that market.
+- **Yarik Paw** — Cooling further. Growth softening with no franchise deal in sight. Not worth chasing.
+- **Nico & Cash** — At floor. Skip.
+- **Verity** — Done until next Halloween.
+- **MrBeast Gaming** — At floor. Not worth the effort.
+
+**Make this next:** Alan Becker figures or stickers right now — "Animation vs. Sonic" just trended and 34M subscribers still have nowhere to buy an official piece of merch, with Episode 41 still incoming in January. Keep JJ & Mikey holiday stock flowing alongside it; Christmas is 11 days out and you're still uncontested.
+
+**Background (not merch):** Minecraft's Deep Freeze update (Ice Caves, Frostbite zombie) launched December 8 — still fresh for holiday gaming-gift conversations this week. The Minecraft Movie sequel (July 2027) is in production in New Zealand. Both are Mojang IP Red Lava Toys cannot make merch of.
+
+---
+
 ## Week of Dec 7, 2026
 
 **🔥 PRIORITY:** JJ & Mikey → Alan Becker (AvM) → Aphmau → SSundee
