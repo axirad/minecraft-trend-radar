@@ -43,7 +43,7 @@
    ============================================================================= */
 
 window.TREND_DATA = {
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   weeks: ["Jun 1","Jun 29","Jul 6","Jul 13","Jul 20","Jul 27","Aug 3","Aug 10","Aug 17","Aug 24","Aug 31","Sep 7","Sep 14","Sep 21","Sep 28","Oct 5","Oct 12","Oct 19","Oct 26","Nov 2","Nov 9","Nov 16","Nov 23","Nov 30","Dec 7","Dec 14","Dec 21"],    // week-start labels, oldest -> newest
 
   entities: [
@@ -126,7 +126,7 @@ window.TREND_DATA = {
     new:  []
   },
 
-  headline: "JJ & Mikey figures are your best bet this week, with Christmas three days away and no official toy on any shelf.",
+  headline: "JJ & Mikey figures are your best bet this week, with Christmas two days away and no official toy on any shelf.",
 
   summary: {
     priority: ["JJ & Mikey","Alan Becker (AvM)","Aphmau","SSundee"],
@@ -134,7 +134,7 @@ window.TREND_DATA = {
     keep: ["PrestonPlayz","Mikecrack"],
     deprioritize: ["Yarik Paw","Nico & Cash","Verity","MrBeast Gaming"],
     notes: [
-      {"name":"JJ & Mikey","take":"Last call before Christmas","why":"No official JJ & Mikey toys are on any shelf, and the Bonkers and Scholastic products don't arrive until Spring 2027. Christmas is three days away, so anything you can ship or hand over now has the whole market to itself."},
+      {"name":"JJ & Mikey","take":"Last call before Christmas","why":"No official JJ & Mikey toys are on any shelf, and the Bonkers and Scholastic products don't arrive until Spring 2027. Christmas is two days away, so anything you can ship or hand over now has the whole market to itself."},
       {"name":"Alan Becker (AvM)","take":"Still hot, no toy anywhere","why":"The 'Animation vs. Sonic' wave is about ten days old and starting to settle, but kids are still searching and nothing official exists to buy. The next Shorts episode hasn't dropped, so January stays open for figures and stickers."},
       {"name":"Aphmau","take":"Season 7 live, mixed retail","why":"Season 7 is in its third week during peak gift buying. Official plush sells out in some places and is marked down in others, so custom figures can fill the gaps."},
       {"name":"SSundee","take":"Two series, still no toy","why":"The Sky series and the Lucky Block series are both still running, and there's no official toy line. Strong audience with little toy competition."},
